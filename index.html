@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Bala Shamiksha ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .card {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    button {
+      margin: 10px;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+      font-size: 18px;
+    }
+    .no {
+      background: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Bala Shamiksha ❤️</h1>
+    <p>Will you be my Valentine?</p>
+
+    <button id="yesBtn" class="yes"
+      onclick="alert('YAY ❤️ You just made my whole day!')">
+      Yes
+    </button>
+
+    <button class="no" onclick="makeYesBigger()">
+      No
+    </button>
+  </div>
+
+  <script>
+    let size = 18;
+
+    function makeYesBigger() {
+      size += 6;
+      const yesBtn = document.getElementById("yesBtn");
+      yesBtn.style.fontSize = size + "px";
+      yesBtn.style.padding = (12 + size/4) + "px " + (24 + size/2) + "px";
+    }
+  </script>
+</body>
+</html>
